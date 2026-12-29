@@ -1,0 +1,12 @@
+[128, 5, 8, 491007187915] leaves and depths (202, 12) (45, 10)
+[160, 5, 8, 489720486247] leaves and depths (267, 13) (47, 10)
+Rejected [128, 5, 8, 491007187916] digits
+Rejected [64, 5, 8, 497606405904] ripple
+Rejected [128, 0, 8, 490844667960] ripple
+Rejected [128, 5, 1, 0] slot
+Rejected [128, 5, False, 0] format
+Rejected [128, 5, 8] format
+Four symbolic cell identities passed
+Half-step grid multipliers checked at 127 orders
+128 slot 0.4910071879 sampled delay 0.900038 1.090219
+160 slot 0.4897204862 sampled delay 0.900023 1.084622
